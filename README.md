@@ -1,5 +1,11 @@
 # Friday 4 December 2026: 33 stories, 6 continents, one front page and a map
 
+[![make.fun · news-image-20261204](https://make.fun/badge/news-image-20261204.svg)](https://make.fun/bounty/news-image-20261204?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204)
+[![rank](https://make.fun/badge/news-image-20261204/minhvo7332/news-image-20261204-v1/rank.svg)](https://make.fun/bounty/news-image-20261204/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204)
+[![reward](https://make.fun/badge/news-image-20261204/minhvo7332/news-image-20261204-v1/reward.svg)](https://make.fun/bounty/news-image-20261204?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204)
+
+Built for [make.fun's news-image-20261204 bounty](https://make.fun/bounty/news-image-20261204) ($100 in USDC).
+
 One image that sums up Friday 4 December 2026's world news: 3 lead stories,
 20 more in the grid, 10 in the wire ticker, and an 8-marker world map.
 
